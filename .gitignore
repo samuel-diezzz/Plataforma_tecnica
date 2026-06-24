@@ -1,0 +1,16 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Base de datos local de desarrollo (si usas SQLite)
+*.sqlite3
+
+# Archivos de configuración con contraseñas o llaves de Firebase
+firebase-sdk.json
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
